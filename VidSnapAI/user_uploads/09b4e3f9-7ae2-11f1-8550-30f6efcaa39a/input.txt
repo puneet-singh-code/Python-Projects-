@@ -1,0 +1,14 @@
+file 'a671209ae57437c6a30d9671127aa2ea.jpg'
+duration 1
+file 'unnamed.jpg'
+duration 1
+file 'images.jpg'
+duration 1
+file '71UUZwoSxCL._AC_UF894,1000_QL80_.jpg'
+duration 1
+file 'sidhu-moose-wala-yes-i-am-student-movie-dyyo1osqcm2hl5nk.jpg'
+duration 1
+file 'unnamed.jpg'
+duration 1
+file 'images.jpg'
+duration 1

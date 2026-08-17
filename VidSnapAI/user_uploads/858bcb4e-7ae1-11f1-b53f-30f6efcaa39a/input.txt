@@ -1,0 +1,10 @@
+file 'Singer-Real-Name-2.jpg'
+duration 1
+file 'Diljit-Dosanjh-1024x559.jpg'
+duration 1
+file 'unnamed.jpg'
+duration 1
+file 'images.jpg'
+duration 1
+file 'Singer-Real-Name-2.jpg'
+duration 1
